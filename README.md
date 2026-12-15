@@ -26,9 +26,12 @@ Get-FileHash .\ValuationAdvisor-0.9.7rc3-Windows-x64-portable.zip -Algorithm SHA
 
 ## Quick Start
 
+> **Bring Your Own API Key (No Keys Bundled):** Neither the Windows installer nor the portable ZIP includes any API keys, credentials, or personal settings. Every user must enter their own settings in the app before running valuations.
+
 1. **Configure Settings (first run):**
-   - Open **Settings** and enter your name and email address as your **SEC EDGAR User-Agent** (required by the SEC for all XBRL filing downloads; no SEC API key is needed).
-   - *(Optional)* Configure an OpenAI-compatible LLM API key if you want AI-assisted filing review, tag mapping, or narrative report generation.
+   - **SEC EDGAR Contact (Required for all live valuations):** Open **Settings** and enter your own name and email address as your SEC EDGAR User-Agent (required by the SEC for XBRL filing downloads; free, no SEC API key needed).
+   - **LLM API Key (Required for AI Agent features):** To use the AI agent features — AI filing review, AI assumption adjustments, AI tag mapping, AI peer suggestions, and AI narrative Word reports — you must configure **your own OpenAI-compatible LLM API key** (along with Base URL and Model ID, e.g., SenseNova, OpenAI, DeepSeek, or another OpenAI-compatible provider) in **Settings**.
+   - **Deterministic Mode (No LLM API key required):** Without an LLM API key, you can still run full deterministic 3-statement financial models, DCF valuations, peer multiples, and live-formula Excel workbooks using SEC EDGAR data.
 2. **Run a Valuation:**
    - **Listed company:** Enter one or more ticker symbols (plus optional peer tickers), select your desired options (Excel workbook, Word report, AI review), and click **Run valuation**.
    - **Private company:** Switch to *Private company (PDF reports)*, select the company's annual report / audited financial statement PDFs, choose listed peers for beta estimation, and optionally set a size premium or marketability discount.
