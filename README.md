@@ -52,6 +52,15 @@ Get-FileHash .\ValuationAdvisor-0.9.7rc3-Windows-x64-portable.zip -Algorithm SHA
 
 ---
 
+## Methodology, Outputs & Sample Walkthrough
+
+- **[Methodology (`docs/METHODOLOGY.md`)](docs/METHODOLOGY.md)** — How Valuation Advisor analyzes equities, models bottom-up **Revenue Drivers**, maps operating drivers and valuation methods across 25+ industries, calibrates Bear / Base / Bull scenarios, and audits optional AI inputs.
+- **[Outputs Guide (`docs/OUTPUT_GUIDE.md`)](docs/OUTPUT_GUIDE.md)** — Walkthrough of the Desktop App & `Adjust inputs` sandbox, every live-formula Excel workbook tab (including Scenario Switches `1–7`), the institutional Word report structure, and Private Company PDF mode.
+- **[Sample Output — Alphabet Inc. (`examples/GOOGL_EXAMPLE.md`)](examples/GOOGL_EXAMPLE.md)** — Worked example showing real Bear / Base / Bull valuation tables, bottom-up Revenue Drivers build, peer multiples, WACC × terminal-growth sensitivity, verified filing quotes, and charts.
+- **[Changelog (`CHANGELOG.md`)](CHANGELOG.md)** — Release history and build notes.
+
+---
+
 ## System Requirements
 
 - **OS:** Windows 10 / Windows 11 (64-bit)
